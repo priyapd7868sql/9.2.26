@@ -1,0 +1,32 @@
+White-Box Testing
+     White-Box Testing is a software testing technique where the internal structure, source code, and logic of the application are fully visible to the tester.
+White-box testing is usually performed by:
+    Developers
+    Software engineers
+    Automation testers with programming knowledge
+White-box testing focuses on Code paths,Decision points,Loops,Conditions,Data flow,Security holes and Error handling
+White-Box Testing Techniques
+1. Statement Coverage
+    Ensures every line of code is executed at least once.
+    Helps find unused or unreachable code.
+2.Branch Coverage (Decision Coverage)
+   Ensures every branch (true/false) of decision statements is tested.
+   Stronger than statement coverage.
+3.Condition Coverage
+   Ensures each condition in a decision is tested for both true and false.
+
+Difference between black box and white box testing.
+
+       Blackbox testing                                                               Whitebox testing
+Black-Box Testing is a software testing technique                               White-Box Testing is a software testing technique where the tester
+where the tester does not know the internal structure                                 has complete knowledge of the internal code,
+or code of the application. Testing is based on inputs                          logic, and structure of the application
+and expected outputs.                    
+  Blackbox testing should be done by                                                 Whitebox testing should be done by
+Testers,QA engineers and End users (UAT)                                          Developers,Automation engineers and
+                                                                                  Security testers
+Functional behavior	                                                              Internal logic
+User requirements	                                                                 Code correctness
+Input/output validation                                                           	Control flow & data flow
+System behavior                                                                    	Execution paths
+
